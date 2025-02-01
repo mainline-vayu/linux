@@ -1032,4 +1032,6 @@ config CHARGER_LN8000
 	help
 	  Say Y here to enable the LionSemi LN8000 charger driver.
 
+source "drivers/power/supply/ti/Kconfig"
+
 endif # POWER_SUPPLY
